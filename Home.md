@@ -26,3 +26,7 @@ The details of the new column (name and expression) are shown at the bottom of t
 Add another column named diff, with expression Math.abs(x - y). This is the absolute difference between "x" and "y".
 Click the "Remove" button next to the "avg" column details, to remove the "avg" column from the spreadsheet.
 Click the "Export CSV" button to export the shown data, including the displayed computed columns, in CSV format.
+
+## Deployment
+
+You can find instructions on how to deploy the Data Manipulator through Docker at the following link: https://git.activageproject.eu/Deployment/DT-AIOTES_docker/wiki/Data+Manipulator
